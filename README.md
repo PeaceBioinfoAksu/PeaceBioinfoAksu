@@ -1,16 +1,28 @@
-## Hi there 👋
+Hi, I'm Peace 👋🏽
 
-<!--
-**PeaceBioinfoAksu/PeaceBioinfoAksu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Genetics & Biotechnology student at AKSU, currently learning how to apply programming and computational tools to biological research.
 
-Here are some ideas to get you started:
+🧬 What I'm Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🐍 Python
+- 🧬 Bioinformatics
+- 🧪 Molecular biology
+- 🧬 RNA-seq analysis
+- 📊 Biological data analysis
+
+🚀 My Goal
+
+To build strong skills in bioinformatics and computational biology while developing practical projects that connect biology, programming, and data analysis.
+
+📚 Currently Working On
+
+- Python fundamentals
+- DNA sequence analysis
+- Basic bioinformatics workflows
+- Building my GitHub portfolio
+
+🔬 My Learning Journey
+
+I'm documenting my progress here as I move from the fundamentals toward more advanced bioinformatics projects.
+
+«Learning biology. Learning code. Connecting the two. 🧬🐍»
